@@ -1,6 +1,5 @@
 #include <dt-bindings/zmk/matrix_transform.h>
 #include <input/processors.dtsi>
-#include <zephyr/dt-bindings/input/input-event-codes.h>
 
 / {
     chosen {
@@ -85,6 +84,7 @@
         };
     };
 };
+
 &spi0 {
     status = "okay";
     compatible = "nordic,nrf-spim";
@@ -102,11 +102,5 @@
         zephyr,axis-x = <0x00>;
         zephyr,axis-y = <0x01>;
         res-cpi = <600>;
-    };
-};
-/ {
-    trackball_listener {
-        compatible = "zmk,input-listener";
-        device = <&trackball>;
     };
 };
