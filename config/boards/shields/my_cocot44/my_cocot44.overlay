@@ -65,6 +65,7 @@
         device = <&trackball>;
         input-processors = <&zip_xy_transform 1>;
     };
+};
 
 &pinctrl {
     spi0_default: spi0_default {
@@ -103,4 +104,8 @@
         zephyr,axis-y = <0x01>;
         res-cpi = <600>;
     };
+};
+
+&uicr {
+    nfct-pins-as-gpios;
 };
